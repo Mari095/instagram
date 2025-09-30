@@ -1,0 +1,275 @@
+<html lang="es"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Grid</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        .container-fluid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            grid-template-rows: repeat(8, 1fr);
+            gap: 8px;
+            background-color: #F8F9FA;
+            height: 100vh;
+        }
+
+        .profiles {
+            overflow-x: auto;
+            overflow-y: hidden;
+            white-space: nowrap;
+        }
+
+        .insta-ring {
+            display: inline-block;
+            padding: 4px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5);
+        }
+        .insta-ring img {
+            display: block;
+            border-radius: 50%;
+            border: 4px solid #F8F9FA;
+        }
+
+        .mensajes {
+            background-color: #F8F9FA;
+            border: 1px solid #F8F9FA;
+            border-radius: 40px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .a {
+            grid-column: span 2 / span 2;
+            grid-row: span 8 / span 8;
+            height: 100%;
+        }
+
+        .b {
+            grid-column: span 7 / span 7;
+            grid-column-start: 3;
+            height: 100px;
+            background-color: transparent;
+        }
+
+        .c {
+            display: grid;
+            grid-column: span 7 / span 7;
+            grid-row: span 7 / span 7;
+            grid-column-start: 3;
+            grid-row-start: 2;
+            background-color: transparent;
+            height: 100%;
+        }
+
+        .d {
+            grid-column: span 3 / span 3;
+            grid-row: span 8 / span 8;
+            grid-column-start: 10;
+            grid-row-start: 1;
+            background-color: transparent;
+            height: 100%;
+        }
+
+        @media (min-width: 1159px) and (max-width: 1263px) {
+
+            .a {
+                grid-column: span 1 / span 1;
+                grid-row: span 8 / span 8;
+            }
+
+            .b {
+                grid-column: span 8 / span 8;
+                grid-column-start: 2;
+            }
+
+            .c {
+                grid-column: span 8 / span 8;
+                grid-row: span 7 / span 7;
+                grid-column-start: 2;
+                grid-row-start: 2;
+            }
+        }
+
+        @media (min-width: 777px) and (max-width: 1158px) {
+
+            .a {
+                grid-column: span 1 / span 1;
+                grid-row: span 8 / span 8;
+            }
+
+            .b {
+                grid-column: span 11 / span 11;
+                grid-column-start: 2;
+            }
+
+            .c {
+                grid-column: span 11 / span 11;
+                grid-row: span 7 / span 7;
+                grid-column-start: 2;
+                grid-row-start: 2;
+            }
+
+            .d {
+                display: none;
+            }
+        }
+
+        @media (min-width: 100px) and (max-width: 766px) {
+
+            .a {
+                display: none;
+
+            }
+
+            .b {
+                grid-column: span 12 / span 12;
+                grid-column-start: 1;
+            }
+
+            .c {
+                grid-column: span 12 / span 12;
+                grid-row: span 7 / span 7;
+                grid-column-start: 1;
+                grid-row-start: 2;
+            }
+
+            .d {
+                display: none;
+            }
+        }
+
+    
+    </style>
+</head>
+
+<body>
+    <div class="container-fluid"> 
+        <nav class="a border-end border-grey">
+            <div class="logo m-4">
+                <img src="img/Logo-Instagram-1-500x281 (1).webp" width="130px">
+            </div>
+            <a class="btn btn-light d-flex" href="#" role="button">
+                <img src="img/home.png" alt="" width="20px"  height="20px"> &nbsp; <strong> Inicio</strong></a>
+                <br>
+            <a class="btn btn-light d-flex" href="#" role="button">
+                <img src="img/lupa.png" alt="" width="20px" height="20px"> &nbsp;  Buscar</a>
+                <br>
+            <a class="btn btn-light d-flex" href="#" role="button">
+                <img src="img/explorar.png" alt="" width="20px" height="20px"> &nbsp;  Explorar</a>
+                <br>
+            <a class="btn btn-light d-flex" href="#" role="button">
+                <img src="img/rrels.png" alt="" width="20px" height="20px"> &nbsp;  Reels</a>
+                <br>
+            <a class="btn btn-light d-flex" href="#" role="button">
+                <img src="img/messenger.png" alt="" width="20px" height="20px"> &nbsp;  Mensajes</a>
+                <br>
+            <a class="btn btn-light d-flex" href="#" role="button">
+                <img src="img/heart.png" alt="" width="20px" height="20px"> &nbsp;  Notificaciones</a>
+                <br>
+            <a class="btn btn-light d-flex" href="#" role="button">
+                <img src="img/more.png" alt="" width="20px" height="20px"> &nbsp;  Crear</a>
+                <br>
+            <a class="btn btn-light d-flex " href="#" role="button">
+                <img src="img/user.png" alt="" width="25px" height="25px" class="rounded-circle me-2">  Perfil</a>
+            
+        </nav>
+        <header class="b">
+            <div class="perfiles d-flex justify-content-center align-items-center h-100 mt-2">
+                 <div class="rounded-circle border border-4 border-grey">
+                    <img src="img/WhatsApp Image 2025-09-30 at 3.24.46 PM.jpeg" alt="" width="60px" height="60px" class="rounded-circle">
+                </div>
+                &nbsp; &nbsp;
+                <div class="insta-ring rounded-circle">
+                    <img src="img/grrr.jpeg" alt="" width="60px" height="60px" class="rounded-circle">
+                </div>
+                &nbsp; &nbsp;
+                <div class="insta-ring rounded-circle">
+                    <img src="img/WhatsApp Image 2025-09-30 at 3.26.40 PM.jpeg" alt="" width="60px" height="60px" class="rounded-circle">
+                </div>
+                &nbsp; &nbsp;
+                <div class="insta-ring rounded-circle">
+                    <img src="img/WhatsApp Image 2025-09-28 at 8.26.21 PM.jpeg" alt="" width="60px" height="60px" class="rounded-circle">
+                </div>
+                &nbsp; &nbsp;
+                <div class="insta-ring rounded-circle">
+                    <img src="img/iow.jpeg" alt="" width="60px" height="60px" class="rounded-circle border border-4 ">
+                </div>
+                &nbsp; &nbsp;
+                <div class="insta-ring rounded-circle">
+                    <img src="img/alana.jpeg" alt="" width="60px" height="60px" class="rounded-circle border border-4 ">
+                </div>
+                &nbsp; &nbsp;
+
+            </div>
+        </header>
+        <section class="c">
+            <div class="d-flex flex-column align-items-center h-100">
+                <div class="post2 border-button border-grey">
+                    <div>
+                        <a href="#" class="d-flex align-items-center p-2 text-dark" style="text-decoration: none; font-size: small;">
+                            <img src="img/WhatsApp Image 2025-09-30 at 3.16.24 PM (1).jpeg" alt="" width="35px" class="rounded-circle border border-2 border-grey me-2">
+                            <strong> maarii_makeup_ </strong> <span> • 1 d</span>
+                        </a>
+                    </div>
+                    <img src="img/WhatsApp Image 2025-09-30 at 3.16.24 PM.jpeg" alt="" width="450px">
+                    <div class="d-flex align-items-center pt-2 ">
+                        <img src="img/heart.png" width="20px" alt="">
+                        &nbsp; &nbsp;
+                        <img src="img/chat.png" width="20px" alt="">
+                        &nbsp; &nbsp;
+                        <img src="img/avion.png" width="20px" alt="">
+                        &nbsp; &nbsp; &nbsp; &nbsp;
+                    </div>
+                    <div class="p-2" style="font-size: small;">
+                        <span>Le gusta a </span> <strong> _.ale_soler._ </strong> y <strong> otras personas</strong>
+                        <br>
+                        <strong> maarii_makeup_ </strong> Un trabajo para toda la vida...
+                        <br>
+                        <span class="text-muted">Ver 1.100 comentarios</span>
+                        <br>
+                        <span class="text-muted mt-2">Agrega un comentario...</span>
+                    </div>
+            </div>
+        </div></section>
+        <aside class="d">
+            <div class="position-absolute top-0 mt-4" style="width: 300px;">
+                <div class="d-flex align-items-center mb-3">
+                    <img src="img/WhatsApp Image 2025-09-30 at 3.24.46 PM.jpeg" alt="" width="50px" class="rounded-circle me-2 mt-2">
+                    <div class="d-flex flex-column me-5">
+                        <strong style="font-size: small;">_marii095_</strong>
+                        <span class="text-muted" style="font-size: small;"> Mari </span>
+                    </div>
+                    <a href="#" class="ms-auto" style="text-decoration: none;"> cambiar</a>
+                </div>
+                <div class="d-flex align-items-center mb-3">
+                    <div class="d-flex flex-column me-5">
+                        <strong style="font-size: small;">Sugerencias para ti</strong>
+                    </div>
+                    <a href="#" class="text-dark ms-auto" style="text-decoration: none;">ver todo</a>
+                </div>
+
+                
+                <div class="text-muted mb-3" style="font-size: small;">
+                    <a href="#" class="text-muted" style="text-decoration: none;">información</a>•
+                    
+                    <a href="#" class="text-muted" style="text-decoration: none;">Ayuda</a>•
+                    
+                    <a href="#" class="text-muted" style="text-decoration: none;">Prensa</a>•
+                   
+                    
+                    <a href="#" class="text-muted" style="text-decoration: none;">privacidad</a>•
+                   
+                    <a href="#" class="text-muted" style="text-decoration: none;">Idioma</a>•
+                    
+                    <a href="#" class="text-muted" style="text-decoration: none;">Meta verified</a>•
+                </div>
+                <span class="text-muted">© 2025 Instagram from Meta</span>
+            </div>
+
+            
+        </aside>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+</body></html>
